@@ -12,6 +12,10 @@ Jobs
 A Job creates one or more Pods and will continue to retry execution of the Pods until a specified number of them successfully terminate. As pods successfully complete, the Job tracks the successful completions. When a specified number of successful completions is reached, the task (ie, Job) is complete. Deleting a Job will clean up the Pods it created. Suspending a Job will delete its active Pods until the Job is resumed again.
 
 A simple case is to create one Job object in order to reliably run one Pod to completion. The Job object will start a new Pod if the first Pod fails or is deleted (for example due to a node hardware failure or a node reboot).
+![Screenshot_20230419-105603_Chrome](https://user-images.githubusercontent.com/124639037/233132551-a134baa8-fe33-4684-8a57-2259e8611404.jpg)
+![Screenshot_20230419-105731_Chrome](https://user-images.githubusercontent.com/124639037/233132867-f6a8267d-4eb9-4efc-8f52-1243dde84854.jpg)
+![Screenshot_20230419-105922_Chrome](https://user-images.githubusercontent.com/124639037/233133279-99030fff-26ee-4d8c-b788-e051132525fd.jpg)
+![Screenshot_20230419-110029_Chrome](https://user-images.githubusercontent.com/124639037/233133599-d81ec261-44a3-4d2f-88f3-c8975d01b0b7.jpg)
 
 You can also use a Job to run multiple Pods in parallel.
 
